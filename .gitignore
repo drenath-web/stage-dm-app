@@ -1,0 +1,19 @@
+# Global
+node_modules
+.env
+.env.*
+*.log
+
+# Backend
+backend/node_modules
+backend/.env
+
+# Frontend
+frontend/node_modules
+
+# Build
+dist
+build
+
+# DB
+pgAdmin.db

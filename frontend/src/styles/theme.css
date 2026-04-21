@@ -1,0 +1,473 @@
+/* =========================
+   RESET GLOBAL (IMPORTANT)
+========================= */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================
+   GLOBAL
+========================= */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f5f7fb;
+  color: #2c3e50;
+}
+
+/* =========================
+   LAYOUT FULL SCREEN
+========================= */
+.layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* =========================
+   SIDEBAR PRO
+========================= */
+.sidebar {
+  width: 240px;
+  min-width: 240px;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  padding: 20px;
+}
+
+/* =========================
+   MAIN AREA
+========================= */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fb;
+}
+
+/* =========================
+   CONTENT WRAPPER (FULL WIDTH FIX)
+========================= */
+.content-wrapper {
+  flex: 1;
+  overflow-y: auto;
+  padding: 30px;
+}
+
+/* CONTENU CENTRÉ MAIS PROPRE */
+.content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =========================
+   HEADER CLEAN
+========================= */
+.header {
+  height: 65px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+  background: #1B75BB;
+  color: white;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* ALIGNEMENT PRO */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* 🔥 espace logo / texte */
+}
+
+.logo {
+  height: 32px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* =========================
+   SIDEBAR MENU
+========================= */
+.menu-title {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #888;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.menu-item {
+  padding: 10px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.menu-item:hover {
+  background: #eef4fb;
+  color: #1B75BB;
+}
+
+.menu-item.active {
+  background: #1B75BB;
+  color: white;
+}
+
+/* =========================
+   CARDS
+========================= */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+/* =========================
+   FORM
+========================= */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+.row > * {
+  flex: 1;
+}
+
+/* =========================
+   INPUT
+========================= */
+input, select, textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #1B75BB;
+}
+
+/* =========================
+   BUTTON
+========================= */
+button {
+  background: #1B75BB;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #155d91;
+}
+
+.btn-logout {
+  background: #e74c3c;
+  padding: 8px 12px;
+}
+
+/* =========================
+   TABLE
+========================= */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table th {
+  background: #1B75BB;
+  color: white;
+  padding: 12px;
+}
+
+.table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.table tr:hover {
+  background: #f5f9ff;
+}
+
+/* =========================
+   BADGES
+========================= */
+.badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.attente { background: #f39c12; }
+.valide { background: #27ae60; }
+.rejete { background: #e74c3c; }
+
+/* =========================
+   DASHBOARD
+========================= */
+.cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  flex: 1;
+  padding: 25px;
+  border-radius: 14px;
+  color: white;
+  text-align: center;
+}
+
+.total { background:#2c3e50; }
+.attente { background:#f39c12; }
+.valide { background:#27ae60; }
+.rejete { background:#e74c3c; }
+
+/* =========================
+   LOGIN
+========================= */
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background: white;
+  padding: 35px;
+  width: 340px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.login-logo {
+  height: 50px;
+  margin-bottom: 10px;
+}
+
+.error-msg {
+  color: red;
+  font-size: 13px;
+}
+
+.login-info {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #777;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media(max-width: 768px) {
+
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+}
+
+/* =========================
+   FIX LOGIN (IMPORTANT 🔥)
+========================= */
+
+/* Empêche le layout global d'affecter le login */
+.login-page {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f7fb;
+}
+
+/* Carte login */
+.login-box {
+  width: 360px;
+  padding: 35px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+/* Inputs bien alignés */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Fix bouton */
+.btn-login {
+  width: 100%;
+}
+
+/* =========================
+   UI PRO MAX 🔥
+========================= */
+
+/* SIDEBAR HEADER */
+.sidebar-header {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #1B75BB;
+}
+
+/* MENU ICON */
+.menu-icon {
+  margin-right: 8px;
+}
+
+/* MENU ITEM PRO */
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+/* ACTIVE */
+.menu-item.active {
+  background: #1B75BB;
+  color: white;
+}
+
+/* HOVER */
+.menu-item:hover {
+  background: #eaf3fc;
+}
+
+/* HEADER TEXT */
+.header-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.subtitle {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+/* CARDS HOVER PRO */
+.card {
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* STAT CARDS UPGRADE */
+.stat-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card::after {
+  content: "";
+  position: absolute;
+  right: -20px;
+  bottom: -20px;
+  width: 80px;
+  height: 80px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 50%;
+}
+
+/* BUTTON FEEDBACK */
+button:active {
+  transform: scale(0.97);
+}
+
+/* TABLE PRO */
+.table th {
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.table td {
+  font-size: 14px;
+}
+
+/* SCROLLBAR PRO */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+
+/* ADMIN ROLES TAG */
+.role-tag {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  border: 1px solid #ddd;
+  background: #f9f9f9;
+}
+
+.role-tag.active {
+  background: #eaf2fb;
+  border-color: #1B75BB;
+}
